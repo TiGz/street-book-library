@@ -9,8 +9,6 @@ project: booklib
 x-eve:
   defaults:
     env: test
-    hints:
-      harness: zai
   requires:
     secrets:
       - GHCR_USERNAME
