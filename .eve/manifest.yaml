@@ -10,7 +10,7 @@ x-eve:
   defaults:
     env: test
     hints:
-      harness: mclaude
+      harness: zai
   requires:
     secrets:
       - GHCR_USERNAME
