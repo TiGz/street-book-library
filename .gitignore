@@ -3,6 +3,7 @@
 .code/
 node_modules/
 .env
+secrets.env
 .eve-horizon.yaml
 *.local
 .DS_Store

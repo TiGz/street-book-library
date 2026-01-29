@@ -3,7 +3,7 @@
 # Learn more: https://github.com/Incept5/eve-horizon
 
 schema: eve/compose/v2
-project: eve-starter
+project: booklib
 
 # Default values applied across environments
 x-eve:
@@ -18,7 +18,7 @@ x-eve:
 
 registry:
   host: ghcr.io
-  namespace: incept5
+  namespace: tigz
   auth:
     username_secret: GHCR_USERNAME
     token_secret: GITHUB_TOKEN
@@ -37,7 +37,7 @@ services:
   api:
     build:
       context: apps/api
-    image: ghcr.io/incept5/eve-starter-api:latest
+    image: ghcr.io/tigz/street-book-library-api:latest
     ports: [3000]
     environment:
       NODE_ENV: production
